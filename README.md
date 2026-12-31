@@ -19,7 +19,7 @@ Mỗi skill trong kho được đóng gói theo hai dạng để ai cũng áp d�
 
 ## Danh mục skill
 
-### 1. Skill tiếng Việt do ACME AI xây dựng (Đợt 1 đã sẵn sàng)
+### 1. Skill tiếng Việt do ACME AI xây dựng (7 skill Đợt 1 & 2 đã sẵn sàng)
 
 | Skill | Nhóm | Công dụng | Trạng thái |
 |---|---|---|---|
@@ -28,6 +28,8 @@ Mỗi skill trong kho được đóng gói theo hai dạng để ai cũng áp d�
 | [`bao-cao-tuan-dung-mau`](skills/van-phong/bao-cao-tuan-dung-mau/) | `van-phong/` | Gom ghi chú rải rác thành báo cáo tuần đúng 5 mục chuẩn công ty | **Sẵn sàng** |
 | [`bien-ban-hop`](skills/van-phong/bien-ban-hop/) | `van-phong/` | Chuyển ghi chép họp thành biên bản có quyết định, bảng đầu việc, người phụ trách và hạn chót | **Sẵn sàng** |
 | [`email-tra-loi-khach`](skills/van-phong/email-tra-loi-khach/) | `van-phong/` | Soạn email phản hồi khách đúng Style Card, không tự cam kết vượt thẩm quyền | **Sẵn sàng** |
+| [`doi-soat-bang-tinh`](skills/bang-tinh/doi-soat-bang-tinh/) | `bang-tinh/` | Đối soát 2 bảng Excel/Sheets bằng công thức + checksum, gắn 4 nhãn lệch chuẩn, cấm cộng nhẩm | **Sẵn sàng** |
+| [`bao-cao-dinh-ky-sheets`](skills/bang-tinh/bao-cao-dinh-ky-sheets/) | `bang-tinh/` | Tóm tắt điều hành định kỳ từ bảng tổng hợp sẵn có, chỉ ra bất thường & gợi ý công thức KPI | **Sẵn sàng** |
 
 Xem lộ trình các nhóm tiếp theo (`bang-tinh/`, `noi-dung/`, `ke-toan/`, `kinh-doanh/`) tại [`skills/README.md`](skills/README.md).
 
