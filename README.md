@@ -13,6 +13,7 @@ Mỗi skill trong kho được đóng gói theo hai dạng để ai cũng áp d�
 
 ## Dùng nhanh theo nền tảng
 
+- **Tải nhanh bản `.zip` sẵn cài (Claude.ai / ChatGPT):** [GitHub Releases mới nhất (`v0.2.0`)](https://github.com/acmeai-vn/skills/releases/latest)
 - [Hướng dẫn dùng trên Claude.ai](docs/dung-tren-claude-ai.md)
 - [Hướng dẫn dùng trên ChatGPT](docs/dung-tren-chatgpt.md)
 - [Hướng dẫn dùng trên Google Gemini (Gems)](docs/dung-tren-gemini.md)
