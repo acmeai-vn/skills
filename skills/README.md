@@ -1,14 +1,20 @@
 # Thư mục `skills/` — Skill tiếng Việt của ACME AI
 
-Các nhóm skill đang được xây dựng lần lượt theo từng đợt:
+Các nhóm skill đang được xây dựng và kiểm thử lần lượt theo từng đợt:
 
-| Nhóm | Phạm vi | Trạng thái |
+| Nhóm | Skill hiện có / phạm vi | Trạng thái |
 |---|---|---|
-| `van-phong/` | Báo cáo tuần đúng mẫu, biên bản họp, email trả lời khách (**Đợt 1**) | Đang xây dựng |
-| `meta/` | `tao-skill` (phỏng vấn Spec 1 trang → xuất `SKILL.md` tiếng Việt), `kiem-thu-skill` (**Đợt 1**) | Đang xây dựng |
+| `meta/` | [`tao-skill`](meta/tao-skill/), [`kiem-thu-skill`](meta/kiem-thu-skill/) | **Sẵn sàng (Đợt 1)** |
+| `van-phong/` | [`bao-cao-tuan-dung-mau`](van-phong/bao-cao-tuan-dung-mau/), [`bien-ban-hop`](van-phong/bien-ban-hop/), [`email-tra-loi-khach`](van-phong/email-tra-loi-khach/) | **Sẵn sàng (Đợt 1)** |
 | `bang-tinh/` | Làm sạch, đối soát bảng tính, báo cáo định kỳ Excel / Google Sheets | Sắp có |
 | `noi-dung/` | Giữ đúng giọng thương hiệu Việt cho nội dung và marketing | Sắp có |
 | `ke-toan/` | Kiểm tra hóa đơn VAT, đối soát công nợ | Sắp có |
 | `kinh-doanh/` | Báo giá từ mẫu, tóm tắt hợp đồng | Sắp có |
 
-Trong thời gian chờ Đợt 1 hoàn thiện, bạn có thể dùng ngay bộ skill cộng đồng đã chọn lọc trong thư mục [`../third-party/`](../third-party/) hoặc tự tạo skill đầu tiên theo [quy trình 7 bước trong `CONTRIBUTING.md`](../CONTRIBUTING.md) và bộ mẫu trong [`../templates/`](../templates/).
+Mỗi skill trong nhóm sẵn sàng đều có đủ:
+- `SKILL.md` (chuẩn mở Agent Skills, tải dạng `.zip` trên Claude.ai / ChatGPT gói hỗ trợ)
+- `ban-nhe.md` (dán nhanh vào Claude Project, ChatGPT Project hoặc Google Gemini Gem)
+- `evals/ca-kiem.md` (tối thiểu 6 ca kiểm gồm ca bình thường, ca biên và ca không được gọi)
+- `templates/` (file biểu mẫu/Style Card đi kèm cho nhóm văn phòng)
+
+Xem hướng dẫn tự tạo skill mới theo quy trình 7 bước tại [`../CONTRIBUTING.md`](../CONTRIBUTING.md) và bộ mẫu trống tại [`../templates/`](../templates/).

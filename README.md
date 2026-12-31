@@ -19,15 +19,15 @@ Mỗi skill trong kho được đóng gói theo hai dạng để ai cũng áp d�
 
 ## Danh mục skill
 
-### 1. Skill tiếng Việt do ACME AI xây dựng (đang triển khai Đợt 1)
+### 1. Skill tiếng Việt do ACME AI xây dựng (Đợt 1 đã sẵn sàng)
 
 | Skill | Nhóm | Công dụng | Trạng thái |
 |---|---|---|---|
-| `tao-skill` | `meta/` | Phỏng vấn theo kiểu Spec 1 trang và xuất `SKILL.md` + `ban-nhe.md` tiếng Việt | Sắp có |
-| `kiem-thu-skill` | `meta/` | Chạy và chấm bộ 5–10 ca kiểm (bình thường, ca biên, ca không gọi) | Sắp có |
-| `bao-cao-tuan-dung-mau` | `van-phong/` | Gom ghi chú rải rác thành báo cáo tuần đúng biểu mẫu công ty | Sắp có |
-| `bien-ban-hop` | `van-phong/` | Chuyển ghi chép họp thành biên bản có đầu việc, người phụ trách, hạn chót | Sắp có |
-| `email-tra-loi-khach` | `van-phong/` | Soạn email phản hồi khách đúng giọng điệu và quy tắc công ty | Sắp có |
+| [`tao-skill`](skills/meta/tao-skill/) | `meta/` | Phỏng vấn theo kiểu Spec 1 trang và xuất `SKILL.md` + `ban-nhe.md` + `ca-kiem.md` tiếng Việt | **Sẵn sàng** |
+| [`kiem-thu-skill`](skills/meta/kiem-thu-skill/) | `meta/` | Chạy và chấm bộ 6+ ca kiểm (bình thường, ca biên, ca không gọi) và đề xuất bản vá tối thiểu | **Sẵn sàng** |
+| [`bao-cao-tuan-dung-mau`](skills/van-phong/bao-cao-tuan-dung-mau/) | `van-phong/` | Gom ghi chú rải rác thành báo cáo tuần đúng 5 mục chuẩn công ty | **Sẵn sàng** |
+| [`bien-ban-hop`](skills/van-phong/bien-ban-hop/) | `van-phong/` | Chuyển ghi chép họp thành biên bản có quyết định, bảng đầu việc, người phụ trách và hạn chót | **Sẵn sàng** |
+| [`email-tra-loi-khach`](skills/van-phong/email-tra-loi-khach/) | `van-phong/` | Soạn email phản hồi khách đúng Style Card, không tự cam kết vượt thẩm quyền | **Sẵn sàng** |
 
 Xem lộ trình các nhóm tiếp theo (`bang-tinh/`, `noi-dung/`, `ke-toan/`, `kinh-doanh/`) tại [`skills/README.md`](skills/README.md).
 
