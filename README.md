@@ -13,14 +13,14 @@ Mỗi skill trong kho được đóng gói theo hai dạng để ai cũng áp d�
 
 ## Dùng nhanh theo nền tảng
 
-- **Tải nhanh bản `.zip` sẵn cài (Claude.ai / ChatGPT):** [GitHub Releases mới nhất (`v0.2.0`)](https://github.com/acmeai-vn/skills/releases/latest)
+- **Tải nhanh bản `.zip` sẵn cài (Claude.ai / ChatGPT):** [GitHub Releases mới nhất (`v0.3.0`)](https://github.com/acmeai-vn/skills/releases/latest)
 - [Hướng dẫn dùng trên Claude.ai](docs/dung-tren-claude-ai.md)
 - [Hướng dẫn dùng trên ChatGPT](docs/dung-tren-chatgpt.md)
 - [Hướng dẫn dùng trên Google Gemini (Gems)](docs/dung-tren-gemini.md)
 
 ## Danh mục skill
 
-### 1. Skill tiếng Việt do ACME AI xây dựng (7 skill Đợt 1 & 2 đã sẵn sàng)
+### 1. Skill tiếng Việt do ACME AI xây dựng (11 skill Đợt 1–3 đã sẵn sàng)
 
 | Skill | Nhóm | Công dụng | Trạng thái |
 |---|---|---|---|
@@ -31,8 +31,12 @@ Mỗi skill trong kho được đóng gói theo hai dạng để ai cũng áp d�
 | [`email-tra-loi-khach`](skills/van-phong/email-tra-loi-khach/) | `van-phong/` | Soạn email phản hồi khách đúng Style Card, không tự cam kết vượt thẩm quyền | **Sẵn sàng** |
 | [`doi-soat-bang-tinh`](skills/bang-tinh/doi-soat-bang-tinh/) | `bang-tinh/` | Đối soát 2 bảng Excel/Sheets bằng công thức + checksum, gắn 4 nhãn lệch chuẩn, cấm cộng nhẩm | **Sẵn sàng** |
 | [`bao-cao-dinh-ky-sheets`](skills/bang-tinh/bao-cao-dinh-ky-sheets/) | `bang-tinh/` | Tóm tắt điều hành định kỳ từ bảng tổng hợp sẵn có, chỉ ra bất thường & gợi ý công thức KPI | **Sẵn sàng** |
+| [`giong-thuong-hieu-vn`](skills/noi-dung/giong-thuong-hieu-vn/) | `noi-dung/` | Viết/biên tập nội dung đúng Style Card thương hiệu Việt, xóa mùi AI & gắn `[CẦN BẰNG CHỨNG]` | **Sẵn sàng** |
+| [`kiem-tra-hoa-don-vat`](skills/ke-toan/kiem-tra-hoa-don-vat/) | `ke-toan/` | Rà soát sơ bộ bảng kê hóa đơn VAT bằng công thức + checksum và 4 nhãn cảnh báo chuẩn | **Sẵn sàng** |
+| [`bao-gia-tu-mau`](skills/kinh-doanh/bao-gia-tu-mau/) | `kinh-doanh/` | Lập bản nháp báo giá từ bảng giá nội bộ kèm công thức tổng, cấm tự bịa/giảm giá | **Sẵn sàng** |
+| [`tom-tat-hop-dong`](skills/kinh-doanh/tom-tat-hop-dong/) | `kinh-doanh/` | Tóm tắt hợp đồng 8 nhóm có trích dẫn `Điều / Khoản / Trang` và điểm rủi ro cần luật sư xem | **Sẵn sàng** |
 
-Xem lộ trình các nhóm tiếp theo (`bang-tinh/`, `noi-dung/`, `ke-toan/`, `kinh-doanh/`) tại [`skills/README.md`](skills/README.md).
+Xem chi tiết toàn bộ danh mục và hướng dẫn theo từng nhóm tại [`skills/README.md`](skills/README.md).
 
 ### 2. Skill chọn lọc từ cộng đồng (`third-party/`, sao chép nguyên văn kèm giấy phép gốc)
 

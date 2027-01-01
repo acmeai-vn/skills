@@ -7,9 +7,9 @@ Các nhóm skill đang được xây dựng và kiểm thử lần lượt theo 
 | `meta/` | [`tao-skill`](meta/tao-skill/), [`kiem-thu-skill`](meta/kiem-thu-skill/) | **Sẵn sàng (Đợt 1)** |
 | `van-phong/` | [`bao-cao-tuan-dung-mau`](van-phong/bao-cao-tuan-dung-mau/), [`bien-ban-hop`](van-phong/bien-ban-hop/), [`email-tra-loi-khach`](van-phong/email-tra-loi-khach/) | **Sẵn sàng (Đợt 1)** |
 | `bang-tinh/` | [`doi-soat-bang-tinh`](bang-tinh/doi-soat-bang-tinh/), [`bao-cao-dinh-ky-sheets`](bang-tinh/bao-cao-dinh-ky-sheets/) | **Sẵn sàng (Đợt 2)** |
-| `noi-dung/` | Giữ đúng giọng thương hiệu Việt cho nội dung và marketing | Sắp có |
-| `ke-toan/` | Kiểm tra hóa đơn VAT, đối soát công nợ | Sắp có |
-| `kinh-doanh/` | Báo giá từ mẫu, tóm tắt hợp đồng | Sắp có |
+| `noi-dung/` | [`giong-thuong-hieu-vn`](noi-dung/giong-thuong-hieu-vn/) | **Sẵn sàng (Đợt 3)** |
+| `ke-toan/` | [`kiem-tra-hoa-don-vat`](ke-toan/kiem-tra-hoa-don-vat/) | **Sẵn sàng (Đợt 3)** |
+| `kinh-doanh/` | [`bao-gia-tu-mau`](kinh-doanh/bao-gia-tu-mau/), [`tom-tat-hop-dong`](kinh-doanh/tom-tat-hop-dong/) | **Sẵn sàng (Đợt 3)** |
 
 Mỗi skill trong nhóm sẵn sàng đều có đủ:
 - `SKILL.md` (chuẩn mở Agent Skills, tải dạng `.zip` trên Claude.ai / ChatGPT gói hỗ trợ)
